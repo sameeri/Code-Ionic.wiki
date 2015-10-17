@@ -1,14 +1,15 @@
 Saibaba Vinayakaya Namaha!
 ------- ------------------
 
-Ionic is a CLI utility. It helps us `build`, `serve`, `emulate`, `configure platforms`, `publish` your hybrid mobile applications.
+The `ionic` npm package we install globally is a `CLI` utility. You should be able to access it from any directory at the shell.
+
+`ionic` helps us `build`, `serve`, `emulate`, `configure platforms`, `publish` our hybrid mobile applications. It is like a manager application helping us with the various stages of our mobile app development.
 
 These are a lot of things that ionic helps us with. To full understand what it does entirely, we can seek help from the tool itself. It has a wealth of information that it can provide us with.
 
-So, on the shell..execute the command `ionic --help` to discover this wealth base.
+So, on the shell... execute the command `ionic --help` to discover this wealth base.
 
 ```sh
-$ ionic --help
  $ ionic --help
   _             _
  (_)           (_)
@@ -185,3 +186,18 @@ state <COMMAND> ...............................  Saves or restores state of your
 docs <TOPIC> ..................................  Opens up the documentation for Ionic
                                                  <TOPIC> the topic to view help documentation for. Use "ls" to view all topics
 ```
+
+
+Of course, if your help info. doesn't match mine, then we are using different versions. My help info says i am using 1.7.3.
+
+
+The whole of the help info. that is spit out at the shell highlights major `category based commands`. These can be thought of as the `high level life cycle steps` of the mobile application development. At a certain point of time, when not writing code to bring our features to life, we will be doing one of these steps.
+
+|Command|Purpose in life|usage|
+|-------|---------------|-----|
+|start|Bootstrap a project based on an existing template|ionic start <template> [options]|
+|serve|Serve up the app in development locally for dev  & testing| ionic serve [options]|
+
+
+
+
