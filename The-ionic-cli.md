@@ -294,3 +294,10 @@ start [options] <PATH> [template] .............  Starts a new Ionic project in t
 |command|category|
 |-------|--------|
 |start|App Development|
+|serve|App Development|
+|platform||
+|run||
+|emulate||
+|build||
+|plugin||
+|resources||
