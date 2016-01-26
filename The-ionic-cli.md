@@ -301,3 +301,9 @@ start [options] <PATH> [template] .............  Starts a new Ionic project in t
 |build||
 |plugin||
 |resources||
+|upload||
+|share||
+|lib||
+|setup||
+|io||
+|security||
