@@ -1,7 +1,7 @@
 Saibaba Vinayakaya namaha!
 ------- -----------------
 
-When you install [ionic]() through npm, you get a powerful command line utility that enables you to develop hybrid mobile applications seamlessly. Developing a mobile application has a totally different lifecycle than a traditional desktop application or a web application. And ionic facilitates in each step of our mobile app. development lifecycle.
+When you install [ionic](https://www.npmjs.com/package/ionic) through npm, you get a powerful command line utility that enables you to develop hybrid mobile applications seamlessly. Developing a mobile application has a totally different lifecycle than a traditional desktop application or a web application. And ionic facilitates in each step of our mobile app. development lifecycle.
 
 `ionic` should be installed at the global level.
 
@@ -64,7 +64,7 @@ Available tasks: (use --help or -h for more info)
    docs  ...........  Opens up the documentation for Ionic
 ```
 
-The above list is specific to [ionic v 1.7]() and may change in the future.
+The above list is specific to [ionic v 1.7](https://github.com/driftyco/ionic-cli/releases/tag/1.7.6) and may change in the future.
 
 To know ionic's version, use the `-v` or `--version` flag/switch.
 
