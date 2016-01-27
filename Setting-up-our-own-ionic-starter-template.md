@@ -88,7 +88,7 @@ So, if ionic introduces a new template, they just update this file and voila.
 
 The `templates` command 
  * Makes a `http` call to the server
- * Serves a part of the json. It just lists out the available templates by parsing the name (the name uses a convention `ionic-starter-<template-name>), and description. 
+ * Serves a part of the json. It just lists out the available templates by parsing the `name` (the name apparently uses a convention `ionic-starter-<template-name>`), and `description`. 
 Nothing else. Simple.
 
 However, the json has an interesting data point `git_url`.
