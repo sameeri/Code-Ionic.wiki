@@ -1,5 +1,5 @@
 The `ionic start` command is highly valuable. It allows us to bootstrap our application and get on our way faster.
-If you are doing one project, then it might not seem so obvious. However, if you are a team developing many applications, then starter templates, and project generators lift off the initial overhead of project setup.
+If you are doing one project, then it might not seem so obvious. However, if you are a team developing many applications, then starter templates, and project generators lift off the initial overhead of project setup and quickly bring you to the purpose of your life - writing application code.
 
 We can definitely view the available ionic starter templates using the `ionic templates` command.
 
