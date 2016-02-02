@@ -1,4 +1,4 @@
-Everything from the `ionic team`.
+## Everything from the `ionic team`.
 
 #### The Ionic Platform
 
